@@ -73,6 +73,10 @@ The chatbot allows users to ask questions and receive AI-generated responses ins
 
 ## 👩‍💻 Author
 
-**Marwa Sayed**
+**Marwa Sayed Hassan**
 
-CodeAlpha Cloud Computing Internship
+Computer Science Student
+
+- LinkedIn: [https://www.linkedin.com/in/your-profile](https://www.linkedin.com/in/marwa-sayed-hassan-b19930336?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- GitHub: https://github.com/mrwts4429-coder
+
